@@ -58,7 +58,7 @@ runs:
     - name: Install Rhesis SDK
       shell: bash
       run: |
-        pip install git+https://github.com/rhesis-ai/rhesis.git@feat/entities-features#subdirectory=sdk
+        pip install rhesis-sdk
 
     - name: Run Rhesis Tests
       id: run-tests
